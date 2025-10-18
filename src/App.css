@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fondo blanco para toda la página */
+body {
+  background: linear-gradient(to bottom,white,#5e9fc2 );
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Contenedor principal */
+.app {
+  min-height: 150vh; 
+}
+
+/* Header superior */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  background-color: #489dcb;
+  height: 100px;
+  color: white;
+  padding: 20px 40px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo + título */
+.header-left {
+  display: flex;
+  align-items: center;
+ 
+}
+
+.logo {
+  max-height: 100%;
+  height: 90px;
+  width: auto;
+  margin-right: 10px;
+}
+
+.title {
+  font-family:Verdana, Geneva, Tahoma, sans-serif ;
+  font-size: 30px;
+  font-weight: bold; 
+  white-space: nowrap;
+  text-shadow: 
+    0 0 5px rgba(255, 255, 255, 0.8),
+    0 0 10px rgba(0, 123, 255, 0.5),
+    2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+  
+
+
+.header-right {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-button {
+  background-color: white;
+  color: #0288d1;
+  border: none;
+  padding: 10px 15px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.nav-button:hover {
+  background-color: #c8f1f6;
+}
+
+
+.theme-light {
+  background: linear-gradient(to bottom, white, #5e9fc2);
+  color: black;
+}
+
+.theme-dark {
+  background: linear-gradient(to bottom, #1e1e1e, #2167ad);
+  color: white;
+}
+
+.theme-dark .header {
+  background-color: #41484c;
+  color: white;
+}
+
+.theme-dark .nav-button {
+  background-color: #def2f5;
+  color: white;
+}
+
+.theme-dark .nav-button:hover {
+  background-color: #274238;
+}
+
+.theme-dark .crypto-card {
+  color: #00d8ff;
+}
